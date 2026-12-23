@@ -20,3 +20,9 @@ A cena é carregada separadamente, limita o DPR e interrompe os quadros fora da 
 Projetos, trajetória e contato foram reorganizados na linguagem escura da hero. O pipeline de churn possui navegação por etapas; os detalhes técnicos ficam em painéis expansíveis. A escultura agrupa software/dados e IA/ML em alturas compartilhadas, mantendo seis controles. As linhas de legenda anteriores foram removidas por não acompanharem a projeção 3D.
 
 Pendente: reconstrução detalhada da escultura, linhas ancoradas à projeção, fluxos entre níveis, validação visual em navegador e testes de WebGL, toque e dispositivos reais.
+
+## V2.4 — refinamento da escultura
+
+A cena procedural recebeu racks com baias e indicadores, dissipadores, perfis metálicos e detalhes no núcleo. As linhas de legenda usam a projeção dos grupos 3D e são atualizadas durante a renderização. As camadas têm flutuação discreta, desativada com movimento reduzido. O carregamento separado e a pausa fora da viewport permanecem.
+
+A referência adicional é `my-portfolio/public/design-site-2.png`. O navegador automatizado estava indisponível nesta etapa: composição, ancoragem visual, estados selecionados, fallback, desempenho e responsividade ainda precisam de validação em dispositivos reais. A reconstrução artística completa e fluxos entre níveis continuam pendentes.

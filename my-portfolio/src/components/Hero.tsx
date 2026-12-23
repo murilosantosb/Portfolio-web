@@ -22,6 +22,7 @@ const Section = styled.section`
   .cta:hover { color: #d8c3ed; border-color: #d8c3ed; } .cta span { transition: transform .25s; } .cta:hover span { transform: translate(3px, -3px); }
   .visual { position: relative; min-width: 0; height: min(760px, 62vw); }
   .scene { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 51%, #25202e 0%, #131219 38%, transparent 72%); } .scene canvas { display: block; }
+  .connectors { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; overflow:visible; } .connectors line { stroke:#b6a9bd; stroke-width:1; } .connectors circle { fill:#e5d5ee; }
   .layer-controls { position: absolute; inset: 0; pointer-events: none; }
   .layer { position: absolute; pointer-events: auto; color: #c9c3cd; background: #0b0b0ecc; border: 0; border-bottom: 1px solid #77717c; text-align: left; padding: 6px 3px; font-size: clamp(11px, .85vw, 14px); cursor: pointer; transition: color .25s, border-color .25s; }
   .layer::after { display: none; content: ''; position: absolute; top: 100%; width: 34px; height: 1px; background: #918699; transform-origin: left center; }
@@ -50,9 +51,9 @@ export default function Hero() {
       <p className="intro reveal">Construo sistemas que conectam código, dados e inteligência.</p>
       <a className="cta reveal" href="#projects">Explorar projetos <span aria-hidden="true">↗</span></a>
     </div>
-    <div className="visual"><div className="scene" aria-hidden="true"><Suspense fallback={null}><Sculpture active={current} /></Suspense></div>
-      <div className="layer-controls" role="group" aria-label="Explorar camadas da arquitetura">
-        {layers.map((layer, i) => <button key={layer.name} className="layer" type="button" aria-label={layer.name} aria-pressed={selected === i} onMouseEnter={() => setActive(i)} onMouseLeave={() => setActive(null)} onFocus={() => setActive(i)} onBlur={() => setActive(null)} onClick={() => setSelected(selected === i ? null : i)}>{layer.short}</button>)}
+    <div className="visual hero-visual"><div className="scene" aria-hidden="true"><Suspense fallback={null}><Sculpture active={current} /></Suspense></div>
+      <svg className="connectors" aria-hidden="true">{layers.map((layer, i) => <g key={layer.name}><line data-line={i}/><circle data-dot={i} r="2.5"/></g>)}</svg><div className="layer-controls" role="group" aria-label="Explorar camadas da arquitetura">
+        {layers.map((layer, i) => <button key={layer.name} className="layer" data-layer={i} type="button" aria-label={layer.name} aria-pressed={selected === i} onMouseEnter={() => setActive(i)} onMouseLeave={() => setActive(null)} onFocus={() => setActive(i)} onBlur={() => setActive(null)} onClick={() => setSelected(selected === i ? null : i)}>{layer.short}</button>)}
       </div><div className="caption" aria-live="polite">{current === null ? <><strong>Além da superfície</strong>Selecione uma área para explorar.</> : <><strong>{layers[current].name}</strong>{layers[current].description}</>}</div>
     </div>
   </div><h2 className="next">Projetos selecionados</h2></Section>

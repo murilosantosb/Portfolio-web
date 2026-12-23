@@ -23,3 +23,8 @@
 - Estudos de caso editoriais, pipeline interativo, trajetória e contato reconstruídos.
 - Quatro alturas na composição 3D e seis controles preservados; refinamento artístico e ancoragem das legendas ainda pendentes.
 - Build e lint executados; validação visual e de acessibilidade em navegador ainda pendente.
+
+## V2.4 — andamento
+
+- Detalhes industriais procedurais e projeção de legendas adicionados à Hero.
+- Pendente: validação visual em desktop, notebook, tablet e celular, seis estados e WebGL; refinamento de materiais, fluxos e geometria para atingir a referência.
