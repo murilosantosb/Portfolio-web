@@ -1,0 +1,25 @@
+# Roadmap — portfólio V2
+
+## Entregue nesta etapa
+
+- Direção visual documentada a partir da referência.
+- Navegação e hero responsivas, com escultura 3D interativa e entrada animada.
+- Seções anteriores preservadas e projetos apresentados após a hero.
+
+## Próximas etapas
+
+- Revisar visualmente a experiência em dispositivos e navegadores reais, inclusive sem WebGL.
+- Redesenhar projetos, apresentação, competências e contato na linguagem da V2, preservando seu conteúdo.
+- Refinar detalhes da escultura e medir desempenho e acessibilidade com dados de dispositivos reais.
+
+## Refinamento da hero
+
+- Escultura com seis conjuntos geométricos, conexões e contexto por área.
+- Animação de entrada, seleção por teclado e toque e pausa da cena fora da tela.
+- Pendente: capturas nos cinco tamanhos solicitados, inspeção de ancoragem e teste dos seis estados em navegador com WebGL.
+
+## V2.3 — progresso
+
+- Estudos de caso editoriais, pipeline interativo, trajetória e contato reconstruídos.
+- Quatro alturas na composição 3D e seis controles preservados; refinamento artístico e ancoragem das legendas ainda pendentes.
+- Build e lint executados; validação visual e de acessibilidade em navegador ainda pendente.
