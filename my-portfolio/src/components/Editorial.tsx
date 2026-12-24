@@ -19,13 +19,10 @@ const Wrap = styled.div`
     gap: clamp(32px, 6vw, 100px);
     align-items: center;
   }
+  article:nth-of-type(even) {
+    grid-template-columns: 1.35fr 1fr;
+  }
   article:nth-of-type(even) .visual {
-    order: -1;
-  }
-  #churn .visual {
-    order: 0;
-  }
-  #pet-classifier .visual {
     order: -1;
   }
   h2 {
@@ -43,8 +40,9 @@ const Wrap = styled.div`
   }
   .visual img {
     width: 100%;
+    aspect-ratio: 1350 / 697;
+    object-fit: cover;
     display: block;
-    border: 1px solid #48444e;
   }
   .visual {
     min-width: 0;
@@ -136,9 +134,6 @@ const Wrap = styled.div`
   #churn details .pipeline {
     margin-top: 24px;
   }
-  #churn .visual img {
-    height: auto;
-  }
   @media (prefers-reduced-motion: no-preference) {
     @supports (animation-timeline: view()) {
       #churn .visual {
@@ -227,14 +222,14 @@ const Wrap = styled.div`
   }
   @media (max-width: 800px) {
     article,
+    article:nth-of-type(even),
     .trajectory {
       grid-template-columns: 1fr;
     }
     article {
       padding: 70px 0;
     }
-    article:nth-of-type(even) .visual,
-    #pet-classifier .visual {
+    article:nth-of-type(even) .visual {
       order: 0;
     }
     .trajectory {

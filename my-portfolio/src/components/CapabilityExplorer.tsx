@@ -1,4 +1,4 @@
-﻿import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
 import { gsap } from 'gsap'
 import styled from 'styled-components'
 import type { Capability } from './capabilities'
@@ -55,7 +55,7 @@ const Panel = styled.div`
     gap: 8px;
     margin: 0 0 20px;
   }
-  .tech-list button {
+  .tech-list span {
     display: flex;
     align-items: center;
     gap: 7px;
@@ -63,24 +63,9 @@ const Panel = styled.div`
     padding: 8px 10px;
     font-size: 12px;
   }
-  .tech-list button[aria-pressed='true'] {
-    border-color: #c7a5ff;
-    color: #e8d7f8;
-  }
   .tech-list svg {
     font-size: 18px;
     flex: none;
-  }
-  .tech-detail strong {
-    display: block;
-    margin-bottom: 5px;
-    font-size: 17px;
-  }
-  .tech-detail p {
-    color: #c7c0ca;
-    font-size: 14px;
-    line-height: 1.55;
-    margin-top: 5px;
   }
   .projects {
     display: grid;
@@ -163,28 +148,15 @@ export function CapabilityNavigation({
   )
 }
 export function TechnologyDetails({ capability }: { capability: Capability }) {
-  const [selected, setSelected] = useState(0)
-  const item = capability.technologies[selected] || capability.technologies[0]
   return (
-    <>
-      <div className="tech-list" role="group" aria-label="Tecnologias">
-        {capability.technologies.map((t, i) => (
-          <button
-            type="button"
-            key={t.name}
-            aria-pressed={item === t}
-            onClick={() => setSelected(i)}
-          >
-            <t.icon aria-hidden="true" />
-            {t.name}
-          </button>
-        ))}
-      </div>
-      <div className="tech-detail" aria-live="polite">
-        <strong>{item.name}</strong>
-        <p>{item.practice}</p>
-      </div>
-    </>
+    <div className="tech-list" role="group" aria-label="Tecnologias">
+      {capability.technologies.map((t) => (
+        <span key={t.name}>
+          <t.icon aria-hidden="true" />
+          {t.name}
+        </span>
+      ))}
+    </div>
   )
 }
 export function RelatedProjects({ capability }: { capability: Capability }) {
