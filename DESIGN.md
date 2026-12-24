@@ -26,3 +26,9 @@ Pendente: reconstrução detalhada da escultura, linhas ancoradas à projeção,
 A cena procedural recebeu racks com baias e indicadores, dissipadores, perfis metálicos e detalhes no núcleo. As linhas de legenda usam a projeção dos grupos 3D e são atualizadas durante a renderização. As camadas têm flutuação discreta, desativada com movimento reduzido. O carregamento separado e a pausa fora da viewport permanecem.
 
 A referência adicional é `my-portfolio/public/design-site-2.png`. O navegador automatizado estava indisponível nesta etapa: composição, ancoragem visual, estados selecionados, fallback, desempenho e responsividade ainda precisam de validação em dispositivos reais. A reconstrução artística completa e fluxos entre níveis continuam pendentes.
+
+## Capability Deep Dive
+
+Os seis controles da escultura abrem uma narrativa na Hero com foco, tecnologias selecionáveis e projetos relacionados. Os capítulos e o retorno são acessíveis por botões; Escape retorna à visão geral. A cena continua montada e ajusta o enquadramento conforme a área e o capítulo. Transições de conteúdo usam GSAP e respeitam movimento reduzido. As áreas de estudo sem evidência nos projetos são identificadas como tal.
+
+A inspeção visual e os testes interativos nos 18 estados, inclusive toque, teclado, fallback WebGL e tamanhos de tela, permanecem pendentes porque o navegador automatizado estava indisponível.

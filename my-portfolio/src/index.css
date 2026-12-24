@@ -1,13 +1,46 @@
 :root {
-  font-family: "Plus Jakarta Sans", sans-serif; color: #eee9e8; background: #09090c;
-  --bg-primary: #11071f; --bg-secondary: #1a0b2e; --bg-tertiary: #6d38a1;
-  --bg-primary-gradient: #6d38a1; --bg-secondary-gradient: #7e6d94; --color-strong: #b38bde;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #eee9e8;
+  background: #09090c;
+  --bg-primary: #11071f;
+  --bg-secondary: #1a0b2e;
+  --bg-tertiary: #6d38a1;
+  --bg-primary-gradient: #6d38a1;
+  --bg-secondary-gradient: #7e6d94;
+  --color-strong: #b38bde;
   font-synthesis: none;
 }
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body { min-width: 320px; overflow-x: hidden; }
-a { color: inherit; text-decoration: none; }
-button { font: inherit; }
-:focus-visible { outline: 2px solid #d4baff; outline-offset: 5px; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  min-width: 320px;
+  overflow-x: hidden;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  font: inherit;
+}
+:focus-visible {
+  outline: 2px solid #d4baff;
+  outline-offset: 5px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -28,3 +28,9 @@
 
 - Detalhes industriais procedurais e projeção de legendas adicionados à Hero.
 - Pendente: validação visual em desktop, notebook, tablet e celular, seis estados e WebGL; refinamento de materiais, fluxos e geometria para atingir a referência.
+
+## Capability Deep Dive
+
+- Dados tipados, capítulos, seleção de tecnologias e links para projetos implementados na Hero.
+- Verificados os seis conjuntos de dados, imagens e âncoras; build e lint executados.
+- Pendente: validação visual e interativa dos seis domínios e três capítulos em navegador e dispositivos reais.

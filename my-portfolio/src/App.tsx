@@ -3,5 +3,13 @@ import Hero from './components/Hero'
 import Editorial from './components/Editorial'
 
 export default function App() {
-  return <><NavBar /><main><Hero /><Editorial /></main></>
+  return (
+    <>
+      <NavBar />
+      <main>
+        <Hero />
+        <Editorial />
+      </main>
+    </>
+  )
 }
